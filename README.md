@@ -1,6 +1,8 @@
 
 # 💫 About Me:
-<br>I'm currently working on the CS50 Harvard course and teaching myself HTML<br>looking for help with furthering my experience with website creation<br>I'm currently learning SQL/HTML<br>Fact: I enjoy reading and drawing digitally
+<br>I'm working on the CS50 Harvard course and teaching myself HTML
+<br>Looking for help with furthering my experience with website creation<br>
+I'm currently learning SQL/HTML<br>Fact: I enjoy reading and drawing digitally
 <br>Cisco badge:  [Cisco](https://www.credly.com/badges/4ac77238-a334-4e94-b086-a7214054575a)
 
 ## 🌐 Socials:
